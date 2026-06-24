@@ -1,0 +1,13 @@
+@media (min-width: 768px) {
+  img {
+    display: inline-block;
+    width: 40%;
+  }
+
+  section {
+    width: 60%;
+    float: right;
+    padding: 0 10px;
+    box-sizing: border-box;
+  }
+}

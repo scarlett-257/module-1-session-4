@@ -1,0 +1,27 @@
+div {
+  box-sizing: border-box;
+  width: 500px;
+  height: 300px;
+  margin: 0 auto;
+  text-align: center;
+  background: white;
+  padding: 50px;
+}
+
+body {
+  background: lightgrey;
+}
+
+h2 {
+  color: red;
+}
+
+p {
+  color: grey;
+}
+
+#button {
+  margin: 10px;
+  background: rgb(48, 155, 255);
+  color: white;
+}

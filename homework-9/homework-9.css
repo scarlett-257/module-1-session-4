@@ -1,0 +1,19 @@
+body {
+  text-align: center;
+}
+
+article {
+  display: inline-block;
+  width: 33%;
+  box-sizing: border-box;
+  border: 1px solid lightgrey;
+  padding: 20px;
+}
+
+@media (max-width: 1024px) {
+  article {
+    display: inline-block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
